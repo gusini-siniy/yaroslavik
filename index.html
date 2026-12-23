@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ярослав Мудрый</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Condensed&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+</head>
+<body>
+    <header>
+        <div class="nav-cont">
+            <nav>
+                <div class="nav-ul">
+                    <span class="logo"><h1>🪿Гусиный Жир</h1></span>
+                    <label class="nav-label-pl"><h2>.</h2></label>
+                    <label class="nav-label-pl"><h2>.</h2></label>
+                    <label class="nav-label-pl"><h2>.</h2></label>
+                    <a class="nav-label" href="#who"><h2>Кто такой?</h2></a>
+                    <a class="nav-label" href="#did"><h2>Что сделал?</h2></a>
+                    <a class="nav-label" href="#itog"><h2>Итоги</h2></a>
+                    <a class="nav-label" href="#quiz"><h2>Квиз</h2></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="section-1">
+            <div class="section-1-content">
+                <div class="black-screen"></div>
+                <div class="dec-circle"></div>
+                <h1>Ярослав Мудрый:Князь Руси.</h1>
+                <div class="images"><img></div>
+                <div class="paragraph-section">
+                    <p>Информация об Ярославе Мудром - Князе Руси</p>
+                    <span class="tags"><p>#мудрый #гусиныйжир #исторический</p></span>
+                    <a class="button-section-1" href="#who"><i class="fa-solid fa-arrow-down"></i></a>
+                </div>
+            </div>
+        </section>
+        <hr>
+        <section  data-aos="fade-right" duration="2100" class="section-2" id="who">
+            <div class="section-2-content">
+                <i class="fa-solid fa-person" id="icon"></i>
+                <h1>Кто такой?</h1>
+                <div class="images"><img></div>
+                <div class="paragraph-section" id="project">
+                    <p>Один из самых популярных князей Древней Руси (978-1054). Он основал город Ярославль, создал первый свод законов "Правда Ярослава". Построил собор в Киеве, Распространил грамотность. </p>
+                </div>
+            </div>
+        </section>
+        <section  data-aos="fade-left" duration="2100" class="section-2" id="did">
+            <div class="section-2-content">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h1 id="biography">Что сделал?</h1>
+                <div class="images"><img></div>
+                <div class="paragraph-section">
+                    <p>Он защитил Русь от набегов, построив стены. Улучшил дипломатию с Европой (женил детей на Европейских принцессах, и сам был женат на Шведчанке), Воевал с Византией.</p>
+            </div>
+        </section>
+        <article class="articl-1" id="itog">
+            <div class="aricl-1-content">
+                <div class="articl-header">
+                    <div class="images"><img></div>
+                    <h1 id="nasled">Итог</h1>
+                    <h2>Это крайне значимый для истории князь, его вклад в Древнею Русь огромен.</h2>
+                </div>
+        </article>
+        <section class="section-2-content">
+            <h1 id="question">№1 Какой город он создал?</h1>
+            <h2 id="zvaniy"></h2>
+            <a class="button-link" onclick="answer1()" id="a1">Ярославль</a>
+            <a class="button-link" onclick="answer2()" id="a2">Москва</a>
+            <a class="button-link" onclick="answer3()" id="a3">Тюмень</a>
+        </section>
+    </main>
+    <footer>
+        <h3>Проект Создан Учеником 6 "В" Класса Логиновым Ростиславом.</h3>
+        <h4>Использована информация с Интернета </h4>
+    </footer>
+    <script>
+        AOS.init({
+        duration: 1000,
+        once: false
+        });
+        function project () {
+            document.querySelector('#project').scrollIntoView({ 
+            behavior: 'smooth' 
+            });
+        }
+        function biography () {
+            document.querySelector('#biography').scrollIntoView({ 
+            behavior: 'smooth' 
+            });
+        }
+        function nasled () {
+            document.querySelector('#nasled').scrollIntoView({ 
+            behavior: 'smooth' 
+            });
+        }
+        function istoch () {
+            document.querySelector('#istoch').scrollIntoView({ 
+            behavior: 'smooth' 
+            });
+        }
+        let score = 0;
+        let quizq = 0;
+        let username;
+        let users = [""];
+
+        function eventchanging () {
+            var tipsselection = document.getElementById("tip_selection");
+            const index = tipsselection.selectedIndex;
+            if(index == 0)
+            {
+                tree();
+            }
+            if(index == 1)
+            {
+                light();
+            }
+            if(index == 2)
+            {
+                decoration();
+            }
+            if(index == 3)
+            {
+                tables();
+            }
+            if(index == 4)
+            {
+                vibe();
+            }
+
+        }
+
+
+        function tree () {
+            var tip1 = document.getElementById("tip1");
+            var tip2 = document.getElementById("tip2");
+            var tip3 = document.getElementById("tip3");
+            tip1.innerHTML = "<h3>- 🎄Живое дерево: Живые хвойные растения создают неповторимую атмосферу праздника благодаря аромату хвои и натуральному виду.</h3>";
+            tip2.innerHTML = "<h3>- 🎄Искусственное дерево: Современные искусственные елки выглядят естественно и позволяют экономить средства каждый год.</h3>";
+            tip3.innerHTML = "<h3>- 🎈Украшения: Используйте тематические игрушки, гирлянды, мишуру, ленты, снежинки и звезды.</h3>";
+        }
+
+
+        function light () {
+            var tip1 = document.getElementById("tip1");
+            var tip2 = document.getElementById("tip2");
+            var tip3 = document.getElementById("tip3");
+            tip1.innerHTML = "<h3>- 🎐Подвесные лампы: Создают уютную атмосферу, особенно хорошо смотрятся над обеденным столом или камином.</h3>";
+            tip2.innerHTML = "<h3>- 🧨Фигурные фонарики: Можно разместить фигурки животных, звезд или снежинок вдоль стен или окон.</h3>";
+            tip3.innerHTML = "<h3>- 🎊Огоньки и свечи: Свечи в стеклянных подсвечниках украсят интерьер и создадут романтическое настроение.</h3>";
+        }
+
+
+        function decoration () {
+            var tip1 = document.getElementById("tip1");
+            var tip2 = document.getElementById("tip2");
+            var tip3 = document.getElementById("tip3");
+            tip1.innerHTML = "<h3>- 🪟Стены и окна: Украсьте стены постерами, плакатами или рисунками с новогодней тематикой. Окна можно оформить белыми кружевными узорами, нарисованными мелком.</h3>";
+            tip2.innerHTML = "<h3>- 🛏️Декоративные подушки и пледы: Они придадут вашему дому особый шарм и комфорт.</h3>";
+            tip3.innerHTML = "<h3>- 🎨Композиции из ветвей деревьев: Составьте композиции из сухих ветвей, покрытых блестящим лаком или глиттером.</h3>";
+        }
+
+
+        function tables () {
+            var tip1 = document.getElementById("tip1");
+            var tip2 = document.getElementById("tip2");
+            var tip3 = document.getElementById("tip3");
+            tip1.innerHTML = "<h3>- ❄️Нежные цвета: Золотистые оттенки будут выглядеть элегантно и дорого</h3>";
+            tip2.innerHTML = "<h3>- 🩶Серебряные украшения: Добавят ощущение богатства и роскоши.</h3>";
+            tip3.innerHTML = "<h3>- ❤️Красные элементы: Красные аксессуары подчеркнут праздничное настроение и поднимут настроение гостям.</h3>";
+        }
+
+
+        function vibe () {
+            var tip1 = document.getElementById("tip1");
+            var tip2 = document.getElementById("tip2");
+            var tip3 = document.getElementById("tip3");
+            tip1.innerHTML = "<h3>- 👃Запахи: Ароматерапия создаст волшебную атмосферу дома. Запах корицы, цитрусовых и ванили идеально подойдет для Нового Года.</h3>";
+            tip2.innerHTML = "<h3>- 🎶Звуковое оформление: Включайте любимые новогодние мелодии и песни, чтобы создать особенное настроение.</h3>";
+            tip3.innerHTML = "<h3>- 🛝Интерактивные зоны: Установите фотозону с тематическими декорациями для гостей.</h3>";
+        }
+
+        function goonquiz () {
+            username = document.getElementById("usernameinput");
+            users.push(username);
+            window.open("quiz.html", "Quiz");
+        }
+
+        function updatequestion() {
+            quizq += 1;
+            let q1a = ["Ярославль", "Москва", "Тюмень"];
+            let q2a = ["Из Финляндии", "Из Франции", "Из Швеции"];
+            let q3a = ["Библия", "Свод законов", "Научная фантастика"];
+            let q4a = ["Повреждена Нога", "Повреждения Мозга", "Проблемы с ЖКТ"];
+            let q5a = ["Святополк", "Тимур", "Ростислав"];
+            let q6a = ["1059", "1054", "Вчера"];
+            let names = ["Новичок", "Знаток", "Гуру"]; //Последние два секретные
+            let qs = ["№1 Какой город он создал?", "№2 Какой национальности была его жена?", "№3 Что представляла собой Русская Правда?", "№4 Какой у него был недуг ( с рождения )?", "№5 Против какого брата он боролся?", "№6 Когда он умер?", "Поздравляем! Вы..."];
+            const question = document.getElementById("question");
+            const a1 = document.getElementById("a1");
+            const a2 = document.getElementById("a2");
+            const name = document.getElementById("zvaniy");
+            const a3 = document.getElementById("a3");
+            question.innerHTML = "<h3>" + qs[quizq] + "</h3>";
+            if(quizq == 0) {
+                a1.innerHTML = "<h3>" + q1a[0] + "</h3>";
+                a2.innerHTML = "<h3>" + q1a[1] + "</h3>";
+                a3.innerHTML = "<h3>" + q1a[2] + "</h3>";
+            }
+            if(quizq == 1) {
+                a1.innerHTML = "<h3>" + q2a[0] + "</h3>";
+                a2.innerHTML = "<h3>" + q2a[1] + "</h3>";
+                a3.innerHTML = "<h3>" + q2a[2] + "</h3>";
+            }
+            if(quizq == 2) {
+                a1.innerHTML = "<h3>" + q3a[0] + "</h3>";
+                a2.innerHTML = "<h3>" + q3a[1] + "</h3>";
+                a3.innerHTML = "<h3>" + q3a[2] + "</h3>";
+            }
+            if(quizq == 3) {
+                a1.innerHTML = "<h3>" + q4a[0] + "</h3>";
+                a2.innerHTML = "<h3>" + q4a[1] + "</h3>";
+                a3.innerHTML = "<h3>" + q4a[2] + "</h3>";
+            }
+            if(quizq == 4) {
+                a1.innerHTML = "<h3>" + q5a[0] + "</h3>";
+                a2.innerHTML = "<h3>" + q5a[1] + "</h3>";
+                a3.innerHTML = "<h3>" + q5a[2] + "</h3>";
+            }
+            if(quizq == 5) {
+                a1.innerHTML = "<h3>" + q6a[0] + "</h3>";
+                a2.innerHTML = "<h3>" + q6a[1] + "</h3>";
+                a3.innerHTML = "<h3>" + q6a[2] + "</h3>";
+            }
+            if(quizq == 6) {
+                score += 1;
+                question.innerHTML = "<h3>Поздравляем 👻! Вы:</h3>";
+                a1.style.display = 'none';
+                a2.style.display = 'none';
+                a3.style.display = 'none';
+                if(score >= 1 & score <= 2){
+                    name.innerHTML = "<h3>" + names[0] + "</h3>";
+                }
+                if(score >= 3 & score <= 4){
+                    name.innerHTML = "<h3>" + names[1] + "</h3>";
+                }
+                if(score >= 5){
+                    name.innerHTML = "<h3>" + names[2] + "</h3>";
+                }
+                //спец. звания :3
+                if(username == "Kirill228"){
+                    name.innerHTML = "<h3>" + names[3] + "</h3>";
+                }
+                if(username == "Admin"){
+                    name.innerHTML = "<h3>" + names[4] + "</h3>";
+                }
+            }
+            if (quizq >= 8) {
+                window.open("game.html", "Results");
+            }
+        }
+
+        function answer1() {
+            let righta = [1, 3, 2, 1, 3, 2];
+            if (righta[quizq] == 1)
+            {
+                score += 1;
+                updatequestion();
+            }
+            else {
+                updatequestion();
+                return;
+            }
+        }
+
+        function answer2() {
+            let righta = [1, 3, 2, 1, 3, 2];
+            if (righta[quizq] == 2)
+            {
+                updatequestion();
+                score += 1;
+                updatequestion();
+            }
+            else {
+                updatequestion();
+                return;
+            }
+        }
+
+        function answer3() {
+            let righta = [1, 3, 2, 1, 3, 2];
+            if (righta[quizq] == 3)
+            {
+            updatequestion();
+                score += 1;
+            }
+            else {
+                updatequestion();
+                return;
+            }
+        }
+
+    </script>
+
+
+</body>
+</html>
